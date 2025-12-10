@@ -1,0 +1,14 @@
+{
+    "name": "eventflow-tickets-mern",
+    "version": "1.0.0",
+    "description": "MERN Stack Visualization",
+    "scripts": {
+        "start": "concurrently \"npm run start --prefix server\" \"npm run dev --prefix client\"",
+        "start:prod": "node server/server.js",
+        "build": "npm install && npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+        "install-all": "npm install && npm install --prefix server && npm install --prefix client"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.0"
+    }
+}
